@@ -1,4 +1,4 @@
-# MVP Plataforma de Autoservicios USM
+## MVP Plataforma de Autoservicios USM
 
 A continuación, se presentan imágenes de la plataforma, en las que se implementaron 4 metas de usuario:
 
